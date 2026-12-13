@@ -233,5 +233,4 @@ Solution: Install the appropriate CUDA and cuDNN versions based on your GPU mode
 
 Solution: Upgrade 7-Zip to the latest version.
 
-## Sponsor
-<img src="https://github.com/YaoFANGUK/video-subtitle-extractor/raw/main/design/sponsor.png" width="600">
+
