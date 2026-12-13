@@ -236,6 +236,5 @@ python ./backend/main.py
 
 解决方案：升级7-zip解压程序到最新版本
 
-## 赞助
-<img src="https://github.com/YaoFANGUK/video-subtitle-extractor/raw/main/design/sponsor.png" width="600">
+
 
